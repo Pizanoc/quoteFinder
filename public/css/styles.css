@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom right, #fff7fb, #f8f4ff);
+    color: #2f2f2f;
+}
+
+.page-wrapper {
+    min-height: 100vh;
+}
+
+.main-title {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #5a2a6d;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #6c6173;
+    font-size: 1.1rem;
+}
+
+.hero-section {
+    margin-bottom: 20px;
+}
+
+.custom-card {
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f0dff0;
+}
+
+.card-title {
+    color: #7a3e88;
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+}
+
+.custom-btn {
+    background-color: #c96fb4;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.custom-btn:hover {
+    background-color: #b85aa2;
+    color: white;
+}
+
+.back-btn {
+    background-color: white;
+    border: 1px solid #d7b6d1;
+    color: #7a3e88;
+    border-radius: 10px;
+    padding: 10px 18px;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #f8e9f5;
+    color: #7a3e88;
+}
+
+.quote-card {
+    background: white;
+    border-left: 6px solid #d98bc7;
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.quote-text {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.author-text {
+    margin: 0;
+    font-style: italic;
+    color: #6b4b66;
+}
+
+.author-link {
+    color: #a03d8f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.author-link:hover {
+    text-decoration: underline;
+}
+
+.custom-modal {
+    border-radius: 18px;
+    border: none;
+}
+
+#authorInfo img {
+    border-radius: 12px;
+    margin-bottom: 15px;
+    max-width: 100%;
+    height: auto;
+}
+
+.footer-text {
+    color: #6c6173;
+    font-size: 0.95rem;
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 10px;
+    border: 1px solid #d8c7d8;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #c96fb4;
+    box-shadow: 0 0 0 0.2rem rgba(201, 111, 180, 0.2);
+}
